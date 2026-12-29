@@ -15,3 +15,7 @@ python3 main.py
 ```
 
 That produces `/output/entry.txt` containing the Day 2 entry.
+
+[![make.fun · u-run-by-nobody-three-days-one-record-d9057c7c](https://make.fun/badge/u-run-by-nobody-three-days-one-record-d9057c7c.svg)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-days-one-record-d9057c7c)
+[![rank](https://make.fun/badge/u-run-by-nobody-three-days-one-record-d9057c7c/azkamahvin88/three-days-one-record-day2/rank.svg)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-days-one-record-d9057c7c)
+[![reward](https://make.fun/badge/u-run-by-nobody-three-days-one-record-d9057c7c/azkamahvin88/three-days-one-record-day2/reward.svg)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-days-one-record-d9057c7c)
